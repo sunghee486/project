@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📘 Weekly Study Notes
+# 📘 My notes
 
 ThingsBoard 연동을 위한 학습 정리 저장소
 
@@ -22,6 +22,5 @@ ThingsBoard 연동을 위한 학습 정리 저장소
 | 🔀 Git & GitHub 
 | 🐳 Docker & WSL 
 | 🐍 Python 
-
 
 ## ✅ 다음 계획
