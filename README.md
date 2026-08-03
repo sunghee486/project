@@ -19,9 +19,8 @@ ThingsBoard 연동을 위한 학습 정리 저장소
 
 | 문서 | 
 |---|
-| 🔀 Git & GitHub | 
-| 🐳 Docker & WSL | 
-| 🐍 Python | 
-
+| 🔀 Git & GitHub 
+| 🐳 Docker & WSL 
+| 🐍 Python 
 
 ## ✅ 다음 계획
