@@ -1,17 +1,27 @@
-# Weekly Study Notes
+<div align="center">
 
-ThingsBoard 연동을 위해 학습한 Python / Docker / WSL / Git 내용을 정리하는 저장소
+# 📘 My notes
 
-## 학습 기간
-2026.07.24 ~ 07.31
+ThingsBoard 연동을 위한 학습 정리 저장소
 
-## 정리 문서
-- [Python 학습정리노트](./Python_학습정리노트.docx)
-- [Docker & WSL 학습정리노트](./Docker_WSL_학습정리노트.docx)
-- [Git 학습정리노트](./Git_학습정리노트.docx)
-- [ThingsBoard 소개 및 리뷰](./ThingsBoard_소개_및_리뷰.pdf)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## 다음에 할 것
-- [ ] ThingsBoard 센서 목록 기반 자동 데이터 입력 스크립트 개발
-- [ ] REST API / MQTT 연동 방식 검토
-- [ ] 실데이터 입력 테스트
+</div>
+
+---
+
+## 📅 학습 기간
+`2026.07.24 ~ 07.31`
+
+## 📂 정리 문서
+
+| 문서 | 
+|---|
+| 🔀 Git & GitHub | 
+| 🐳 Docker & WSL | 
+| 🐍 Python | 
+
+
+## ✅ 다음 계획
